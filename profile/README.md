@@ -70,7 +70,7 @@ We design, build, and scale products end to end: AI agents, ERP and CRM platform
 
 | ⚡ Agentforce Launches | 🎨 Generative Assets | 🧩 Odoo Apps | 🏆 Years of Excellence |
 |:---:|:---:|:---:|:---:|
-| **120+** | **5M+** | **23** | **10+** |
+| **120+** | **5M+** | **31** | **10+** |
 | Salesforce Summit Partner | generated for clients | published on apps.odoo.com | since 2015 |
 
 </div>
@@ -263,6 +263,23 @@ We design, build, and scale products end to end: AI agents, ERP and CRM platform
 | 🧾 **[Odoo Asset Management](https://sdlccorp.com/products/odoo-asset-management/)** | Asset tracking and management inside Odoo |
 | 🔗 **[Amazon Vendor Central ↔ Odoo Connector](https://sdlccorp.com/products/amazon-vendor-central-to-odoo-connector/)** | Syncs Amazon Vendor Central with Odoo |
 | 🛍️ **[Shopify ↔ Odoo Integration](https://sdlccorp.com/products/shopify-odoo-integration-app/)** | Connects Shopify stores with Odoo |
+
+<details>
+<summary><b>🟣 Our 31 apps on the Odoo App Store</b></summary>
+<br/>
+
+| Category | Apps |
+|---|---|
+| 🔗 **Ecommerce & marketplace connectors** | Shopify · WooCommerce · Magento · BigCommerce · PrestaShop · Amazon · eBay · ShipStation |
+| 📊 **Analytics & reporting** | BI Dashboard · Power BI Connector · Financial Reports · Inventory Analytics Pro · Employee Dashboard · Project Task Dashboard |
+| 🏗️ **Industry solutions** | Construction Management · Property Management · Hotel Management System · Parking Management · Project Costing |
+| 🛒 **Point of Sale** | POS Receipt Designer · POS Product Price |
+| 🔐 **Security & administration** | User Login Audit · IP Restriction · Smart Access Controller · PostgreSQL Query Execute |
+| 🧰 **Productivity & operations** | AI Assistant · Asset Management · Maintenance QR Code · WhatsApp Messenger · Print Bridge · Chatter Position |
+
+👉 Browse them all at **[apps.odoo.com](https://apps.odoo.com/apps/modules/browse?author=SDLC%20Corp)**
+
+</details>
 
 <details>
 <summary><b>🔬 From our R&D Labs</b></summary>
