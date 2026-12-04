@@ -4,13 +4,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:007BFF,100:00C6FF&height=150&section=header&text=SDLC%20Corp&fontSize=56&fontColor=ffffff&fontAlignY=32&desc=AI-First%20Product%20Engineering%20Company&descAlignY=58&descSize=19&animation=fadeIn" width="100%" alt="SDLC Corp banner"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,55:007BFF,100:00C6FF&height=140&section=header&text=SDLC%20Corp&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=AI-First%20Product%20Engineering%20Company&descAlignY=70&descSize=19&animation=fadeIn" width="100%" alt="SDLC Corp banner"/>
 
 <a href="https://sdlccorp.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sdlccorp-logo-dark.png"/>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sdlccorp-logo-light.png"/>
-    <img src="./assets/sdlccorp-logo-light.png" alt="SDLC Corp — Your Technology Partner" height="70"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sdlc-logo-white.png"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sdlc-logo-black.png"/>
+    <img src="./assets/sdlc-logo-black.png" alt="SDLC Corp — Your Technology Partner" height="70"/>
   </picture>
 </a>
 
