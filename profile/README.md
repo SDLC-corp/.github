@@ -4,16 +4,18 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=SDLC%20Corp&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=AI-First%20Product%20Engineering%20Company&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="SDLC Corp banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:007BFF,100:00C6FF&height=180&section=header&text=SDLC%20Corp&fontSize=60&fontColor=ffffff&fontAlignY=34&desc=AI-First%20Product%20Engineering%20Company&descAlignY=56&descSize=19&animation=fadeIn" width="100%" alt="SDLC Corp banner"/>
 
 <a href="https://sdlccorp.com/">
-  <img src="https://sdlccorp-web-prod.blr1.digitaloceanspaces.com/homepage/assets/brand/sdlccorp-logo.webp" alt="SDLC Corp logo" height="70"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sdlccorp-logo-dark.png"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sdlccorp-logo-light.png"/>
+    <img src="./assets/sdlccorp-logo-light.png" alt="SDLC Corp — Your Technology Partner" height="80"/>
+  </picture>
 </a>
 
-<br/><br/>
-
 <a href="https://sdlccorp.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2C9AD8&center=true&vCenter=true&width=720&lines=Transforming+Industries+with+AI-First+Innovation;Built+AI-First.+Not+Just+AI-Powered.;Agentic+%E2%80%A2+Generative+%E2%80%A2+Predictive+Systems;AI+%E2%80%A2+ERP+%E2%80%A2+CRM+%E2%80%A2+Gaming+%E2%80%A2+Blockchain+%E2%80%A2+Cloud" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=007BFF&center=true&vCenter=true&width=720&height=40&lines=Transforming+Industries+with+AI-First+Innovation;Built+AI-First.+Not+Just+AI-Powered.;Agentic+%E2%80%A2+Generative+%E2%80%A2+Predictive+Systems;AI+%E2%80%A2+ERP+%E2%80%A2+CRM+%E2%80%A2+Gaming+%E2%80%A2+Blockchain+%E2%80%A2+Cloud" alt="Typing SVG"/>
 </a>
 
 <p>
@@ -21,7 +23,7 @@
 </p>
 
 <p>
-  <a href="https://sdlccorp.com/"><img src="https://img.shields.io/badge/Website-sdlccorp.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://sdlccorp.com/"><img src="https://img.shields.io/badge/Website-sdlccorp.com-007BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/company/sdlccorp"><img src="https://img.shields.io/badge/LinkedIn-SDLC%20Corp-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/sdlccorp"><img src="https://img.shields.io/badge/X-@sdlccorp-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://www.youtube.com/@sdlccorp"><img src="https://img.shields.io/badge/YouTube-@sdlccorp-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
@@ -30,10 +32,10 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/ISO-27001-success?style=flat-square" alt="ISO 27001"/>
-  <img src="https://img.shields.io/badge/SOC-2-success?style=flat-square" alt="SOC 2"/>
-  <img src="https://img.shields.io/badge/HIPAA-Compliant-success?style=flat-square" alt="HIPAA"/>
-  <img src="https://img.shields.io/badge/GDPR-Compliant-success?style=flat-square" alt="GDPR"/>
+  <img src="https://img.shields.io/badge/ISO-27001-007BFF?style=flat-square" alt="ISO 27001"/>
+  <img src="https://img.shields.io/badge/SOC-2-007BFF?style=flat-square" alt="SOC 2"/>
+  <img src="https://img.shields.io/badge/HIPAA-Compliant-007BFF?style=flat-square" alt="HIPAA"/>
+  <img src="https://img.shields.io/badge/GDPR-Compliant-007BFF?style=flat-square" alt="GDPR"/>
   <img src="https://img.shields.io/badge/Odoo-Official%20Partner-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo Official Partner"/>
   <img src="https://img.shields.io/badge/Salesforce-Summit%20Partner-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce Summit Partner"/>
 </p>
@@ -268,8 +270,8 @@ We design, build, and scale products end to end: AI agents, ERP and CRM platform
 
 | Project | Status |
 |---|---|
-| **Neural Orchestrator** | ![GA](https://img.shields.io/badge/-GA-brightgreen?style=flat-square) |
-| **LivingRAG™** | ![Beta](https://img.shields.io/badge/-Beta-blue?style=flat-square) |
+| **Neural Orchestrator** | ![GA](https://img.shields.io/badge/-GA-007BFF?style=flat-square) |
+| **LivingRAG™** | ![Beta](https://img.shields.io/badge/-Beta-00C6FF?style=flat-square) |
 | **EdgeInference OS** | ![Internal](https://img.shields.io/badge/-Internal-lightgrey?style=flat-square) |
 | **EvalForge** | ![Internal](https://img.shields.io/badge/-Internal-lightgrey?style=flat-square) — being productized for external teams |
 
@@ -365,14 +367,14 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://sdlccorp.com/contact-us/"><img src="https://img.shields.io/badge/Get%20a%20Free%20Consultation-2C5364?style=for-the-badge&logo=rocket&logoColor=white" alt="Free consultation"/></a>
-<a href="https://calendly.com/sdlccorp/"><img src="https://img.shields.io/badge/Book%20a%20Call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a call"/></a>
-<a href="mailto:sales@sdlccorp.com"><img src="https://img.shields.io/badge/sales@sdlccorp.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="tel:+14155940097"><img src="https://img.shields.io/badge/+1%20415%20594%200097-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/></a>
+<a href="https://sdlccorp.com/contact-us/"><img src="https://img.shields.io/badge/Get%20a%20Free%20Consultation-007BFF?style=for-the-badge&logo=rocket&logoColor=white" alt="Free consultation"/></a>
+<a href="https://calendly.com/sdlccorp/"><img src="https://img.shields.io/badge/Book%20a%20Call-0F172A?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a call"/></a>
+<a href="mailto:sales@sdlccorp.com"><img src="https://img.shields.io/badge/sales@sdlccorp.com-00C6FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="tel:+14155940097"><img src="https://img.shields.io/badge/+1%20415%20594%200097-0F172A?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,45:007BFF,100:0F172A&height=120&section=footer" width="100%" alt="footer"/>
 
 <sub>© SDLC Corp · <a href="https://sdlccorp.com/">sdlccorp.com</a></sub>
 
